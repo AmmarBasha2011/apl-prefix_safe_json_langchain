@@ -1,20 +1,20 @@
 {
-  "name": "prefix_safe_json_langchain",
-  "package": "prefix-safe-json-langchain",
-  "version": "1.0.0",
-  "title": "مكتبة prefix_safe_json_langchain — مكتبة psj_langchain للغة APL للغة APL",
-  "description": "مكتبة psj_langchain للغة APL. كلمات عربية للغة APL تلف حزمة psj_langchain.",
-  "entry": "prefix_safe_json_langchain_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "prefix-safe-json-langchain"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "prefix_safe_json_langchain"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-prefix_safe_json_langchain"
+ "name": "prefix_safe_json_langchain",
+ "package": "prefix-safe-json-langchain",
+ "version": "1.0.0",
+ "title": "مكتبة prefix_safe_json_langchain للغة APL",
+ "description": "مكتبة psj_langchain للغة APL. كلمات عربية للغة APL تلف حزمة psj_langchain.",
+ "entry": "prefix_safe_json_langchain_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "prefix-safe-json-langchain"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "prefix_safe_json_langchain"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-prefix_safe_json_langchain"
 }
