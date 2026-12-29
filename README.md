@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة prefix_safe_json_langchain للغة APL
 
 مكتبة psj_langchain للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `psj_langchain`.
